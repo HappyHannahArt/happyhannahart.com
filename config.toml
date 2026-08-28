@@ -81,7 +81,7 @@ pluralizelisttitles = false
     defaultDescription = "Welcome to Happy Hannah Art! Celebrating pets, animals, and treats through my artwork!"
     copyright = "Copyright ©2026 Happy Hannah Art LLC"
 
-    enableRecaptchaInContactForm = true
+    enableRecaptchaInContactForm = false
     googleRecaptchaKey = "6LdcXQkqAAAAAKkZBdxtF_CIHLCz5DG1QF5e_3sM"
     enableGoogleMaps = false
     
