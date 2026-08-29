@@ -118,7 +118,8 @@ pluralizelisttitles = false
     # at 'exampleSite/data/carousel'.
     # For more information take a look at the README.
     enable = true
-    auto_play = true
+    loop = false
+    auto_play = false
     slide_speed = 2000
     pagination_speed = 1000
 
@@ -129,7 +130,7 @@ pluralizelisttitles = false
 [params.recent_posts]
     enable = true
     title = "Recent Blogs"
-    subtitle = "Store updates, cartoons, life fun, and the occasional snacks!"
+    subtitle = "Store updates, cartoons, doodles and fun!"
     hide_summary = false
 
 [params.footer.recent_posts]

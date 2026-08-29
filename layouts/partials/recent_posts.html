@@ -21,9 +21,9 @@
                         <div class="top">
                             <div class="image" style="overflow:hidden">
                                 {{ if isset .Params "banner" }}
-                                <a href="{{ .Permalink }}" class="btn btn-template-transparent-primary"><img src="{{ .Params.banner | relURL }}" class="img-responsive" alt="" ></a>
+                                <a href="{{ .Permalink }}" class="btn btn-template-transparent-primary" aria-label="Read post: {{ .Title }}"><img src="{{ .Params.banner | relURL }}" class="img-responsive" alt="" ></a>
                                 {{ else }}
-                                <a href="{{ .Permalink }}" class="btn btn-template-transparent-primary"><img src="{{ "img/placeholder.png" | relURL }}" class="img-responsive" alt=""></a>
+                                <a href="{{ .Permalink }}" class="btn btn-template-transparent-primary" aria-label="Read post: {{ .Title }}"><img src="{{ "img/placeholder.png" | relURL }}" class="img-responsive" alt=""></a>
                                 {{ end }}
                             </div>                       
                             <!--<div class="text">

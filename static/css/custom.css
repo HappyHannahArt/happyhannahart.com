@@ -125,8 +125,15 @@ body {
   color: #333333;
 }
 
-.box-image-text .content p, .box-image-text.blog .author-category {
+.box-image-text .content p, .box-image-text.blog .author-category, #blog-listing-medium .post .author-category {
   color: #333333;
+}
+
+.pager .disabled > a,
+.pager .disabled > a:hover,
+.pager .disabled > a:focus,
+.pager .disabled > span {
+  color: #555555 !important;
 }
 
 .text-danger {
@@ -175,24 +182,4 @@ body {
 
 .icon {
   font-size: 40px;
-}
-
-/* Styling for Pencilbooth signup form */
-.pb-subscribe-form, .pb-message, .pb-form {
-  margin: 0px !important;
-  text-align: left !important;
-  padding-left: 0px !important;
-  font-size: 18px !important;
-  font-weight:normal !important;
-  padding-bottom:20px !important;
-}
-
-.pb-form, .pb-subscribe-form {
-  padding-bottom:20px !important;
-  padding-top:0px !important;
-  margin-top: 0px !important;
-}
-
-.pb-email-input, .pb-success-message-wrapper, .pb-success-message-title, .pb-success-message, .pb-error-message {
-  font-size: 18px !important;
 }
